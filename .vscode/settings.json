@@ -1,0 +1,11 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "amazonQ.inlineSuggestions": false,
+  "editor.tabCompletion":"off",
+  "antigravity.autocomplete.enabled": false,
+  "python.terminal.useEnvFile": true
+}
